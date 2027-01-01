@@ -70,7 +70,7 @@ class _RegionPrinter:
             # just print start and end lines
             lineno_w = len(str(end_line + 1))  # last will always be biggest
             start_repr = cls._display_single_line(
-                lines, start_line, start_col, len(lines[start_line]) - 1, lineno_w)
+                lines, start_line, start_col, len(lines[start_line]) - 2, lineno_w)
             end_repr = cls._display_single_line(
                 lines, end_line, 0, end_col, lineno_w)
             return (f'{start_repr}\n'
